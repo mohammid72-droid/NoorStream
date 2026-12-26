@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoorStream</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">Live TV</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_favorites">Favorites</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_recent">Recent</string>
+    <string name="search_hint">Search channels, movies, series…</string>
+
+    <!-- Main screen -->
+    <string name="no_playlist_title">Welcome to NoorStream</string>
+    <string name="no_playlist_subtitle">Lightweight, open-source player for Xtream Codes and M3U playlists.</string>
+    <string name="btn_add_playlist">Add Playlist</string>
+    <string name="btn_manage_playlists">Playlists</string>
+    <string name="empty_category">No items found here.</string>
+    <string name="empty_favorites">No favorites yet. Tap the star on any channel or movie.</string>
+    <string name="playlist_synced">Synced: %1$d live, %2$d movies, %3$d series</string>
+    <string name="sync_failed">Sync failed: %1$s</string>
+
+    <!-- Sync progress -->
+    <string name="sync_authenticating">Authenticating account…</string>
+    <string name="sync_live_channels">Loading live channels…</string>
+    <string name="sync_movies">Loading movies…</string>
+    <string name="sync_series">Loading series…</string>
+    <string name="sync_downloading_m3u">Downloading M3U playlist…</string>
+    <string name="sync_parsing_m3u">Parsing playlist…</string>
+    <string name="error_cannot_open_file">Cannot open the selected file</string>
+
+    <!-- Playlists screen -->
+    <string name="title_playlists">Playlists</string>
+    <string name="add_xtream">Xtream Codes</string>
+    <string name="add_m3u_url">M3U URL</string>
+    <string name="add_m3u_file">Local M3U File</string>
+    <string name="field_name">Playlist name</string>
+    <string name="field_server_url">Server URL (http://server:port)</string>
+    <string name="field_m3u_url">M3U / M3U8 URL</string>
+    <string name="field_username">Username</string>
+    <string name="field_password">Password</string>
+    <string name="field_user_agent">User-Agent (optional)</string>
+    <string name="btn_save_sync">Save &amp; Sync</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_sync">Sync</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_activate">Open</string>
+    <string name="active_badge">Active</string>
+    <string name="confirm_delete_title">Delete playlist?</string>
+    <string name="confirm_delete_msg">Remove \"%1$s\" and its cached channels?</string>
+    <string name="field_required">Please fill in all required fields</string>
+    <string name="playlist_stats">%1$d Live · %2$d Movies · %3$d Series</string>
+    <string name="account_meta">Status: %1$s · Expires: %2$s</string>
+    <string name="type_xtream">Xtream</string>
+    <string name="type_m3u_url">M3U URL</string>
+    <string name="type_m3u_file">M3U File</string>
+    <string name="no_playlists_yet">No playlists added yet. Choose a source below.</string>
+
+    <!-- Series screen -->
+    <string name="season_label">Season %1$s</string>
+    <string name="episode_label">Ep %1$d · %2$s</string>
+    <string name="loading_series">Loading episodes…</string>
+    <string name="no_episodes">No episodes available for this series.</string>
+    <string name="series_m3u_note">Series episodes are supported for Xtream Codes playlists.</string>
+
+    <!-- Player -->
+    <string name="live_badge">LIVE</string>
+    <string name="player_error">Playback error. Retrying…</string>
+    <string name="player_error_fatal">Unable to play stream: %1$s</string>
+    <string name="player_fallback_ts">Switching to MPEG-TS stream…</string>
+    <string name="player_audio_tracks">Audio Tracks</string>
+    <string name="player_subtitles">Subtitles</string>
+    <string name="player_tracks_none">No selectable tracks available</string>
+    <string name="player_track_off">Off</string>
+    <string name="player_aspect_fit">Aspect: Fit</string>
+    <string name="player_aspect_fill">Aspect: Stretch</string>
+    <string name="player_aspect_zoom">Aspect: Zoom</string>
+    <string name="player_brightness">Brightness %1$d%%</string>
+    <string name="player_volume">Volume %1$d%%</string>
+    <string name="player_locked">Screen locked</string>
+    <string name="player_unlocked">Screen unlocked</string>
+    <string name="player_tracks">Tracks</string>
+    <string name="player_pip">PiP</string>
+    <string name="player_lock">Lock</string>
+    <string name="player_aspect">Aspect</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings</string>
+    <string name="section_playback">Playback</string>
+    <string name="setting_live_format">Live stream format (Xtream)</string>
+    <string name="format_hls">HLS (.m3u8) — Recommended</string>
+    <string name="format_ts">MPEG-TS (.ts)</string>
+    <string name="setting_buffer">Buffer profile</string>
+    <string name="buffer_low">Low latency (Fast channel zap)</string>
+    <string name="buffer_balanced">Balanced</string>
+    <string name="buffer_high">High buffer (Slow networks)</string>
+    <string name="setting_hw_decoder">Prefer hardware decoder</string>
+    <string name="setting_hw_decoder_desc">Disable on older devices if video stutters or shows black screen</string>
+    <string name="setting_user_agent">Default User-Agent</string>
+    <string name="section_app">App &amp; Language</string>
+    <string name="setting_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_ar">العربية (Arabic)</string>
+    <string name="lang_en">English</string>
+    <string name="setting_clear_cache">Clear logo cache</string>
+    <string name="setting_clear_history">Clear watch history</string>
+    <string name="cache_cleared">Image cache cleared</string>
+    <string name="history_cleared">Watch history cleared</string>
+    <string name="section_about">About</string>
+    <string name="about_text">NoorStream v%1$s\nOpen-source MIT licensed IPTV player built with Media3 ExoPlayer and Kotlin.</string>
+    <string name="btn_save">Save</string>
+</resources>

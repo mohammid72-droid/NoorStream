@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نور ستريم</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">القنوات</string>
+    <string name="nav_movies">الأفلام</string>
+    <string name="nav_series">المسلسلات</string>
+    <string name="nav_favorites">المفضلة</string>
+
+    <!-- Categories -->
+    <string name="cat_all">الكل</string>
+    <string name="cat_recent">الأخيرة</string>
+    <string name="search_hint">ابحث عن قناة أو فيلم أو مسلسل…</string>
+
+    <!-- Main screen -->
+    <string name="no_playlist_title">أهلاً بك في نور ستريم</string>
+    <string name="no_playlist_subtitle">مشغل خفيف ومفتوح المصدر لأكواد إكستريم وقوائم M3U.</string>
+    <string name="btn_add_playlist">إضافة قائمة تشغيل</string>
+    <string name="btn_manage_playlists">القوائم</string>
+    <string name="empty_category">لا توجد عناصر في هذا التصنيف.</string>
+    <string name="empty_favorites">لا توجد مفضلات بعد. اضغط على النجمة بجانب أي قناة أو فيلم.</string>
+    <string name="playlist_synced">تم التحديث: %1$d قناة، %2$d فيلم، %3$d مسلسل</string>
+    <string name="sync_failed">فشل التحديث: %1$s</string>
+
+    <!-- Sync progress -->
+    <string name="sync_authenticating">جاري التحقق من الحساب…</string>
+    <string name="sync_live_channels">جاري تحميل القنوات المباشرة…</string>
+    <string name="sync_movies">جاري تحميل الأفلام…</string>
+    <string name="sync_series">جاري تحميل المسلسلات…</string>
+    <string name="sync_downloading_m3u">جاري تنزيل قائمة M3U…</string>
+    <string name="sync_parsing_m3u">جاري قراءة القائمة…</string>
+    <string name="error_cannot_open_file">تعذر فتح الملف المحدد</string>
+
+    <!-- Playlists screen -->
+    <string name="title_playlists">قوائم التشغيل</string>
+    <string name="add_xtream">أكواد إكستريم (Xtream)</string>
+    <string name="add_m3u_url">رابط M3U</string>
+    <string name="add_m3u_file">ملف M3U محلي</string>
+    <string name="field_name">اسم القائمة</string>
+    <string name="field_server_url">رابط السيرفر (http://server:port)</string>
+    <string name="field_m3u_url">رابط M3U / M3U8</string>
+    <string name="field_username">اسم المستخدم</string>
+    <string name="field_password">كلمة المرور</string>
+    <string name="field_user_agent">User-Agent (اختياري)</string>
+    <string name="btn_save_sync">حفظ ومزامنة</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_sync">تحديث</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_activate">فتح</string>
+    <string name="active_badge">نشطة</string>
+    <string name="confirm_delete_title">حذف القائمة؟</string>
+    <string name="confirm_delete_msg">هل تريد حذف \"%1$s\" وبياناتها المخزنة؟</string>
+    <string name="field_required">يرجى تعبئة جميع الحقول المطلوبة</string>
+    <string name="playlist_stats">%1$d قناة · %2$d فيلم · %3$d مسلسل</string>
+    <string name="account_meta">الحالة: %1$s · الانتهاء: %2$s</string>
+    <string name="type_xtream">Xtream</string>
+    <string name="type_m3u_url">رابط M3U</string>
+    <string name="type_m3u_file">ملف M3U</string>
+    <string name="no_playlists_yet">لم تتم إضافة أي قائمة بعد. اختر مصدراً من الأسفل.</string>
+
+    <!-- Series screen -->
+    <string name="season_label">الموسم %1$s</string>
+    <string name="episode_label">الحلقة %1$d · %2$s</string>
+    <string name="loading_series">جاري تحميل الحلقات…</string>
+    <string name="no_episodes">لا توجد حلقات متاحة لهذا المسلسل.</string>
+    <string name="series_m3u_note">عرض حلقات المسلسلات مدعوم لقوائم Xtream Codes.</string>
+
+    <!-- Player -->
+    <string name="live_badge">مباشر</string>
+    <string name="player_error">خطأ في التشغيل. جاري إعادة المحاولة…</string>
+    <string name="player_error_fatal">تعذر تشغيل البث: %1$s</string>
+    <string name="player_fallback_ts">جاري التحويل إلى بث MPEG-TS…</string>
+    <string name="player_audio_tracks">مسارات الصوت</string>
+    <string name="player_subtitles">الترجمة</string>
+    <string name="player_tracks_none">لا توجد مسارات متاحة للاختيار</string>
+    <string name="player_track_off">إيقاف</string>
+    <string name="player_aspect_fit">الأبعاد: احتواء</string>
+    <string name="player_aspect_fill">الأبعاد: ملء الشاشة</string>
+    <string name="player_aspect_zoom">الأبعاد: تكبير</string>
+    <string name="player_brightness">السطوع %1$d%%</string>
+    <string name="player_volume">الصوت %1$d%%</string>
+    <string name="player_locked">تم قفل الشاشة</string>
+    <string name="player_unlocked">تم إلغاء القفل</string>
+    <string name="player_tracks">المسارات</string>
+    <string name="player_pip">صورة داخل صورة</string>
+    <string name="player_lock">قفل</string>
+    <string name="player_aspect">الأبعاد</string>
+
+    <!-- Settings -->
+    <string name="title_settings">الإعدادات</string>
+    <string name="section_playback">التشغيل</string>
+    <string name="setting_live_format">صيغة البث المباشر (Xtream)</string>
+    <string name="format_hls">HLS (.m3u8) — موصى به</string>
+    <string name="format_ts">MPEG-TS (.ts)</string>
+    <string name="setting_buffer">حجم التخزين المؤقت (Buffer)</string>
+    <string name="buffer_low">منخفض (تنقل سريع بين القنوات)</string>
+    <string name="buffer_balanced">متوازن</string>
+    <string name="buffer_high">مرتفع (للإنترنت الضعيف)</string>
+    <string name="setting_hw_decoder">تفضيل فك التشفير بالعتاد (Hardware)</string>
+    <string name="setting_hw_decoder_desc">أوقفه على الأجهزة القديمة إذا ظهر تقطع أو شاشة سوداء</string>
+    <string name="setting_user_agent">معرّف User-Agent الافتراضي</string>
+    <string name="section_app">التطبيق واللغة</string>
+    <string name="setting_language">اللغة</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="lang_ar">العربية (Arabic)</string>
+    <string name="lang_en">English</string>
+    <string name="setting_clear_cache">مسح ذاكرة الشعارات</string>
+    <string name="setting_clear_history">مسح سجل المشاهدة</string>
+    <string name="cache_cleared">تم مسح ذاكرة الصور</string>
+    <string name="history_cleared">تم مسح سجل المشاهدة</string>
+    <string name="section_about">حول التطبيق</string>
+    <string name="about_text">نور ستريم v%1$s\nمشغل IPTV مفتوح المصدر برخصة MIT مبني بـ Kotlin و Media3 ExoPlayer.</string>
+    <string name="btn_save">حفظ</string>
+</resources>

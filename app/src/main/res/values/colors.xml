@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0D1117</color>
+    <color name="bg_surface">#161B22</color>
+    <color name="bg_surface_elevated">#1F2630</color>
+    <color name="stroke_subtle">#2B3340</color>
+
+    <color name="accent">#00C2B2</color>
+    <color name="accent_bright">#00E0CE</color>
+    <color name="accent_dim">#113336</color>
+    <color name="favorite_gold">#FFB020</color>
+    <color name="danger">#FF4D5E</color>
+
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_on_accent">#06201D</color>
+
+    <color name="player_scrim">#99000000</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Signal waves -->
+    <path
+        android:pathData="M36,36 A26,26 0 0,1 72,36"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00C2B2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    <!-- Rounded play triangle -->
+    <path
+        android:fillColor="#00E0CE"
+        android:pathData="M43,40 L71,56 C73.2,57.3 73.2,60.5 71,61.8 L43,77.8 C40.8,79.1 38,77.5 38,74.9 L38,42.9 C38,40.3 40.8,38.7 43,40 Z" />
+</vector>
